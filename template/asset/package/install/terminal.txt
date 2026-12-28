@@ -63,7 +63,16 @@ xfce4-terminal
 ## ## Package / Terminal / gnome-terminal
 ##
 
-gnome-terminal
+#gnome-terminal
+
+
+
+
+##
+## ## Package / Terminal / velocitty
+##
+
+velocitty
 
 
 
