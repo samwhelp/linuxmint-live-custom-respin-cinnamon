@@ -1,9 +1,5 @@
 
 
-[org.cinnamon.muffin.wayland.keybindings]
-restore-shortcuts=['<Super><Alt>Escape']
-
-
 [org.cinnamon.desktop.wm.preferences]
 action-double-click-titlebar='toggle-maximize'
 action-middle-click-titlebar='lower'

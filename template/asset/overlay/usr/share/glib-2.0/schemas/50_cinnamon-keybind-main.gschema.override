@@ -1,5 +1,9 @@
 
 
+[org.cinnamon.muffin.wayland.keybindings]
+restore-shortcuts=['<Super><Alt>Escape']
+
+
 [org.cinnamon.desktop.keybindings.wm]
 activate-window-menu=['<Alt>space']
 begin-move=['<Super>e']
